@@ -11,8 +11,8 @@
 
 <p align="center">
   <img
-    src="https://file.garden/arXR1DUoVeI8IzVY/IMG_20261203_100406.png"
-    width="265"
+    src="https://file.garden/arXR1DUoVeI8IzVY/Untitled15_20261203103010.png"
+    width="315"
   />
 </p>
 
