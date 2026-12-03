@@ -11,7 +11,7 @@
 
 <p align="center">
   <img
-    src="https://files.catbox.moe/zkdw7p.png"
+    src="https://file.garden/arXR1DUoVeI8IzVY/IMG_20261203_100406.png"
     width="265"
   />
 </p>
