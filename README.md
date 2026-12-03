@@ -5,14 +5,14 @@
 <p align="center">
   <img
    src="https://komarev.com/ghpvc/?username=sorbetflakes&color=d61515&style=plastic&label=🚀"
-   width="80"
+   width="75"
 />
 </p>
 
 <p align="center">
   <img
     src="https://file.garden/arXR1DUoVeI8IzVY/IMG_20261203_100406.png"
-    width="270"
+    width="265"
   />
 </p>
 
