@@ -12,7 +12,7 @@
 <p align="center">
   <img
     src="https://file.garden/arXR1DUoVeI8IzVY/sorbambiflake"
-    width="245"
+    width="235"
   />
 </p>
 
